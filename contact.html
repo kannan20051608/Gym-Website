@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Dragon Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.jpg">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="Dragon Fitness Studio">
+        <span>Dragon Fitness Studio</span>
+    </div>
+
+    <nav>
+        <ul id="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="join.html" class="join-btn">Join Now</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<!-- CONTACT HERO -->
+<section class="contact-hero">
+    <h1>Contact Us</h1>
+    <p>Get in touch & calculate your BMI instantly</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <!-- CONTACT INFO -->
+    <div class="contact-info">
+        <h2>Dragon Fitness Studio</h2>
+        <p>Unisex Gym • Personal Training • Friendly Environment</p>
+
+        <p><strong>Phone:</strong> 9944352200 / 9499016572</p>
+
+        <div class="contact-buttons">
+            <a href="tel:9944352200" class="cta-btn">Call Now</a>
+            <a href="https://wa.me/919944352200" class="cta-btn whatsapp">WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea placeholder="Your Message" rows="4"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</section>
+
+<!-- BMI CALCULATOR -->
+<section class="bmi-section">
+    <h2>BMI Calculator</h2>
+    <p>Check your Body Mass Index and know your fitness status</p>
+
+    <div class="bmi-box">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <div id="bmi-result"></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2013 Dragon Fitness Studio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Dragon Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.jpg">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.jpg" alt="Dragon Fitness Studio">
+        <span>Dragon Fitness Studio</span>
+    </div>
+
+    <nav>
+        <ul id="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="join.html" class="join-btn">Join Now</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<!-- GALLERY HERO -->
+<section class="gallery-hero">
+    <h1>Our Gym Gallery</h1>
+    <p>Workout • Strength • Transformation</p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+    <div class="gallery-grid">
+
+        <!-- IMAGES 1 to 40 -->
+        <!-- Copy-paste friendly & exact filename format -->
+
+        <div class="gallery-item"><img src="images/gallery/1 (1).png" onclick="openLightbox(1)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (2).png" onclick="openLightbox(2)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (3).png" onclick="openLightbox(3)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (4).png" onclick="openLightbox(4)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (5).png" onclick="openLightbox(5)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (6).png" onclick="openLightbox(6)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (7).png" onclick="openLightbox(7)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (8).png" onclick="openLightbox(8)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (9).png" onclick="openLightbox(9)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (10).png" onclick="openLightbox(10)"></div>
+
+        <div class="gallery-item"><img src="images/gallery/1 (11).png" onclick="openLightbox(11)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (12).png" onclick="openLightbox(12)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (13).png" onclick="openLightbox(13)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (14).png" onclick="openLightbox(14)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (15).png" onclick="openLightbox(15)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (16).png" onclick="openLightbox(16)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (17).png" onclick="openLightbox(17)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (18).png" onclick="openLightbox(18)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (19).png" onclick="openLightbox(19)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (20).png" onclick="openLightbox(20)"></div>
+
+        <div class="gallery-item"><img src="images/gallery/1 (21).png" onclick="openLightbox(21)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (22).png" onclick="openLightbox(22)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (23).png" onclick="openLightbox(23)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (24).png" onclick="openLightbox(24)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (25).png" onclick="openLightbox(25)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (26).png" onclick="openLightbox(26)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (27).png" onclick="openLightbox(27)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (28).png" onclick="openLightbox(28)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (29).png" onclick="openLightbox(29)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (30).png" onclick="openLightbox(30)"></div>
+
+        <div class="gallery-item"><img src="images/gallery/1 (31).png" onclick="openLightbox(31)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (32).png" onclick="openLightbox(32)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (33).png" onclick="openLightbox(33)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (34).png" onclick="openLightbox(34)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (35).png" onclick="openLightbox(35)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (36).png" onclick="openLightbox(36)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (37).png" onclick="openLightbox(37)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (38).png" onclick="openLightbox(38)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (39).png" onclick="openLightbox(39)"></div>
+        <div class="gallery-item"><img src="images/gallery/1 (40).png" onclick="openLightbox(40)"></div>
+
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <span class="nav prev" onclick="changeImage(-1)">❮</span>
+    <img id="lightbox-img">
+    <span class="nav next" onclick="changeImage(1)">❯</span>
+</div>
+
+<footer class="footer">
+    <p>© 2013 Dragon Fitness Studio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
